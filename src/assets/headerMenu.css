@@ -1,0 +1,62 @@
+
+.box-menu{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    background-color: rgb(163, 159, 159);
+}
+ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.menu ul li a{
+    text-decoration: none;
+    color: black;
+    padding: 10px 15px;
+    display: inline-block;
+}
+
+.menu ul li:hover{
+    background-color: rgb(104, 101, 101);
+    cursor: pointer;
+}
+
+.sub-menu{
+    display: none;
+    position: absolute;
+    background-color: rgb(163, 159, 159);
+    margin-top: 15px;
+    border-radius: 5px;
+    
+}
+.menu ul li:hover .sub-menu{
+    display: block;
+}
+
+.Drawer-box{
+    position: fixed;
+    top: 0;
+    left: -33%;
+    width: 30%;
+    height: 100%;
+    background-color: rgb(200, 198, 198);
+    z-index: 1000;
+}
+.isDrawer{
+    left: 0;
+}
+button{
+    border: none;
+}
+
+.popup{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.515);
+}
+
+
